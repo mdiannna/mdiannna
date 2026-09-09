@@ -1,8 +1,6 @@
 ## Hi there 👋
 
--  I’m currently working on AI Systems in Healthcare.
-
-- ⚡ Fun fact: I learned coding when I was 12.
+I am passionate about technologies and the way they are improving our lives.
 <!--
 **mdiannna/mdiannna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -17,3 +15,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+![Technology banner](https://raw.githubusercontent.com/mdiannna/mdiannna/main/technology_AI_banner.png)
